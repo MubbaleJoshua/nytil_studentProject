@@ -1,0 +1,9 @@
+﻿# Protect live Namecheap credentials & private logs
+includes/config.php
+logs/
+error_log
+.well-known/
+cgi-bin/
+*.pdf
+Screenshots/
+.env
